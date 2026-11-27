@@ -1,4 +1,4 @@
-name: notebook
+name: notebook2
 channels:
   - conda-forge
 dependencies:
